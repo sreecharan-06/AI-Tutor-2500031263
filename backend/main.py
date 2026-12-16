@@ -30,4 +30,4 @@ def getstudents():
             ]
 
 if __name__ == "__main__":
-    uvicorn.run("main:klu", host="127.0.0.1", port=2027, reload=True)
+    uvicorn.run("main:klu",host="127.0.0.1",port=2027,reload=True)

@@ -1,2 +1,5 @@
 project.txt
 .env
+
+__pycache__/
+*.pyc
