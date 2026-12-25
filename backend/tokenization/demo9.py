@@ -41,4 +41,4 @@ for pair, frequency in pair_frequency.items():
 # The uncased tokenizer lowercases text, so decoding does not restore capitals.
 decoded_text = tokenizer.decode(token_ids)
 
-print("\nDecoded Text:", decoded_text)dea
+print("\nDecoded Text:", decoded_text)
